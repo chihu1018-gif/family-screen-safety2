@@ -1,0 +1,19 @@
+{
+  "name": "family-screen-safety-backend",
+  "version": "1.0.0",
+  "description": "Signaling server and web host for Family Screen Safety",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

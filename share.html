@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Family Screen Safety - Share</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1>🛡️ Family Screen Safety</h1>
+    <div class="subtitle">Share this device</div>
+  </header>
+
+  <div class="card">
+    <h2>Pairing Code</h2>
+    <div id="pairingCode" class="code-display">---</div>
+    <div class="row">
+      <button id="btnRegen" class="primary">Regenerate Code</button>
+      <button id="btnCopy">Copy</button>
+    </div>
+    <div id="deviceInfo" style="margin-top:12px;color:#94a3b8;font-size:0.85rem;"></div>
+  </div>
+
+  <div class="card">
+    <h2>Share Status</h2>
+    <div id="shareStatus" class="status offline">Not sharing</div>
+    <div id="shareControls" class="row">
+      <button id="btnScreenShare">📱 Allow Screen Share</button>
+      <button id="btnFrontCam">📷 Allow Front Camera</button>
+      <button id="btnBackCam">📷 Allow Back Camera</button>
+      <button id="btnStopShare" class="danger" disabled>⏹ Stop Sharing</button>
+    </div>
+    <div style="margin-top:14px;">
+      <video id="localPreview" muted playsinline autoplay style="display:none;max-width:300px;"></video>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Notes</h2>
+    <p style="color:#94a3b8;font-size:0.9rem;line-height:1.6;">
+      On Android, screen share requires the browser's built-in MediaProjection prompt.
+      For reliable background operation use the companion APK.
+      Camera & screen sharing always require your explicit permission.
+    </p>
+  </div>
+</div>
+<script src="/socket.io/socket.io.js"></script>
+<script src="/webrtc-client.js"></script>
+<script src="/share.js"></script>
+</body>
+</html>

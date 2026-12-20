@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Family Screen Safety - Watch</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1>🛡️ Family Screen Safety</h1>
+    <div class="subtitle">View a paired device</div>
+  </header>
+
+  <div class="card">
+    <h2>Connect</h2>
+    <div class="row">
+      <input id="pairingInput" placeholder="Enter pairing code e.g. ABC-DEF-GHJ" maxlength="11">
+      <button id="btnConnect" class="primary">Connect</button>
+    </div>
+    <div id="connStatus" style="margin-top:12px;">
+      <span class="status offline">Not connected</span>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Saved Devices</h2>
+    <div id="savedList" class="pairing-list" style="color:#94a3b8;font-size:0.9rem;">
+      No saved devices
+    </div>
+  </div>
+
+  <div class="card" id="viewerCard" style="display:none;">
+    <h2><span id="deviceName">Device</span> <span id="onlineStatus" class="status offline">Offline</span></h2>
+    <div class="video-area">
+      <video id="remoteVideo" autoplay playsinline></video>
+      <div id="videoPlaceholder" class="placeholder">Select a source below</div>
+    </div>
+    <div class="row">
+      <button id="btnViewScreen">📱 Screen</button>
+      <button id="btnViewFront">📷 Front</button>
+      <button id="btnViewBack">📷 Back</button>
+      <button id="btnStopView" class="danger" disabled>⏹ Stop</button>
+      <button id="btnDisconnect" class="danger">✖ Disconnect</button>
+    </div>
+  </div>
+</div>
+<script src="/socket.io/socket.io.js"></script>
+<script src="/webrtc-client.js"></script>
+<script src="/watch.js"></script>
+</body>
+</html>
